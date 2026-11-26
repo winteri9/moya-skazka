@@ -32,7 +32,7 @@ npm run preview   # http://localhost:4321
 **`src/data/site.ts` → `TELEGRAM_URL`**
 
 ```ts
-export const TELEGRAM_URL = "https://t.me/moya_skazka_bot"; // ⚠️ ЗАМЕНИТЕ
+export const TELEGRAM_URL = "https://t.me/moya_skazka_ai"; // ⚠️ ЗАМЕНИТЕ
 ```
 
 Обе CTA-кнопки (первый экран и финальный блок) берут адрес только отсюда — менять в одном месте.
