@@ -8,7 +8,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "fonts": "node scripts/fetch-fonts.mjs"
+    "fonts": "node scripts/fetch-fonts.mjs",
+    "bundle:pages": "node scripts/bundle-pages.mjs"
   },
   "dependencies": {
     "astro": "^7.4.12"

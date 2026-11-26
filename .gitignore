@@ -5,3 +5,5 @@ pics/
 .DS_Store
 Thumbs.db
 *.log
+deploy/github-pages/
+deploy/*.zip
